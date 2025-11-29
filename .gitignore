@@ -1,19 +1,17 @@
-# Ignore Environment Variables (API Keys)
+# 1. Block Secrets in ALL folders (Recursive)
 .env
 .env.local
-backend/.env
-frontend/.env.local
+**/.env
+**/.env.local
 
-# Ignore Python Dependencies
-venv/
-__pycache__/
-*.pyc
-
-# Ignore Node Dependencies
+# 2. Block Dependencies in ALL folders
 node_modules/
-.next/
-dist/
-build/
+**/node_modules/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
 
-# System files
+# 3. Block System Files
 .DS_Store
+*.pyc

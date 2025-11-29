@@ -1,0 +1,41 @@
+{
+    "post": {
+      "postId": "simulated_crypto_scam_001",
+      "platform": "json",
+      "url": "http://twitter.com/crypto_king/status/12345",
+      "title": "URGENT: Bitcoin to hit $1M tomorrow! Buy now! #crypto #scam",
+      "publishTime": "2025-11-27T12:00:00Z",
+      "viewCount": 50000,
+      "likeCount": 4500,
+      "commentCount": 10
+    },
+    "channel": {
+      "channelId": "user_crypto_king",
+      "channelName": "Crypto King 99",
+      "subscribers": 100
+    },
+    "engagements": [
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:05Z", "userId": "bot_01" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:10Z", "userId": "bot_02" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:12Z", "userId": "bot_03" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:15Z", "userId": "bot_04" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:18Z", "userId": "bot_05" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:20Z", "userId": "bot_06" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:22Z", "userId": "bot_07" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:25Z", "userId": "bot_08" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:28Z", "userId": "bot_09" },
+      { "eventType": "comment", "timestamp": "2025-11-27T12:01:30Z", "userId": "bot_10" }
+    ],
+    "users": {
+      "bot_01": { "userId": "bot_01", "username": "user_8473", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_02": { "userId": "bot_02", "username": "user_3829", "accountAgeDays": 2, "followerCount": 1, "reputationScore": 0 },
+      "bot_03": { "userId": "bot_03", "username": "user_1111", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_04": { "userId": "bot_04", "username": "user_2222", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_05": { "userId": "bot_05", "username": "user_3333", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_06": { "userId": "bot_06", "username": "user_4444", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_07": { "userId": "bot_07", "username": "user_5555", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_08": { "userId": "bot_08", "username": "user_6666", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_09": { "userId": "bot_09", "username": "user_7777", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 },
+      "bot_10": { "userId": "bot_10", "username": "user_8888", "accountAgeDays": 1, "followerCount": 0, "reputationScore": 0 }
+    }
+  }
