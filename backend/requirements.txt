@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+langgraph
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+pydantic
+tavily-python
+google-search-results
+pillow
+requests

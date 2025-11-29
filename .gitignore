@@ -1,0 +1,19 @@
+# Ignore Environment Variables (API Keys)
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Ignore Python Dependencies
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Node Dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# System files
+.DS_Store
